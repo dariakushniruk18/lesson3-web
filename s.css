@@ -1,0 +1,32 @@
+.paragraph1 {
+  color: orange; 
+  letter-spacing: 17px; 
+  word-spacing: 5px; 
+}
+
+.paragraph2 {
+  color: gray; 
+  letter-spacing: 15px; 
+  text-decoration: underline; 
+}
+
+.paragraph3 {
+  color: #ff3366; 
+  text-align: center; 
+  word-spacing: 10px; 
+}
+
+.paragraph4 {
+  color: red; 
+  text-align: right; 
+  letter-spacing: 6px; 
+  text-transform: lowercase; 
+}
+
+.paragraph5 {
+  color: green; 
+  text-align: center; 
+  letter-spacing: 7px; 
+  text-decoration: underline; 
+  text-transform: uppercase; 
+}

@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+int main(void){
+    int a,x;
+    scanf("%d\n%d",&a,&x);
+    
+
+    printf("%d\n",x+a);
+    return 0;
+}

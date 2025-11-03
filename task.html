@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="light">
+    <button id="theme-toggle">Сменить тему</button>
+
+    <h1>Поступление в Хогвартс</h1>
+
+    <form class="form">
+      <label for="name">
+        Имя:
+        <input type="text" name="name" required />
+      </label>
+
+      <label for="house">
+        Факультет
+        <select name="house" id="">
+          <option value="1">Гриффиндор</option>
+          <option value="2">Слизерин</option>
+          <option value="3">Пуффендуй</option>
+          <option value="4">Когтевран</option>
+        </select>
+      </label>
+
+      <label for="wand">
+        Волшебная палочка:
+        <input type="text" name="wand" required />
+      </label>
+
+      <button>Отправить сову</button>
+    </form>
+    <script>
+    const body =document.body;
+    document.getElementById("theme-toggle").onclick=()=>{
+        body.classList.toggle("dark")
+        body.classList.toggle("light")
+
+
+
+    };
+   
+    </script>
+  </body>
+</html>
